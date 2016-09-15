@@ -1,4 +1,4 @@
-Stocator can be used natively with Hadoop.
+Stocator can be used natively with Hadoop MapReduce
 
 * Download Hadoop 2.7.x
 * Add stocator-all-in-one.jar to the HADOOP_CLASSPATH
