@@ -8,3 +8,5 @@ Stocator can be used natively with Hadoop MapReduce
       <name>fs.default.name</name>
       <value>swift2d://container.service/test</value>
     </property>`
+alternatively you can provide this parameter as a command line argument. For exmple
+`./bin/hadoop jar hadoop-mapreduce-client-jobclient-2.7.2-tests.jar TestDFSIO -Dtest.build.data=swift2d://container.service/data -Dfs.default.name=swift2d://container.service/ -write -nrFiles 3 -fileSize 10MB -resFile /local/out/summary-write.txt`
